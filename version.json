@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "2.18",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.18.apk",
-  "size": 144610,
-  "sha256": "02e9fd54a2ece8657c76314b8a610503f5a85dbc49fef9a207f999b008d988ed",
-  "notes": "2.18 puts the transport row into the design Sayed chose: shuffle, previous, play, next, repeat on the background itself with no card, five equal slots so the two ends mirror each other, thin outline icons, and play the only filled element. Shuffle turns queue shuffling on and off, repeat cycles off, repeat the queue and repeat the one song, and each button shows its state in the accent colour."
+  "versionCode": 21,
+  "versionName": "2.19",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.19.apk",
+  "size": 148706,
+  "sha256": "8f9da665cfd2727bcceb4593513db170640b81063a69a5fe58b0f2a58088ecfc",
+  "notes": "2.19 is about the app closing by itself. It now writes every crash to a file on the phone (Settings > Keeping it alive > Last crash shows it, with a Clear button), and it fixes one real cause found in the code: the automatic lyrics lookup called back into the Settings and lyrics screens from its own background thread, and Android kills an app that touches its views from a background thread. The same screen has Battery: keep running, which opens the system switch that stops MIUI closing the app in the background. If it still exits, the log now names the reason."
 }
