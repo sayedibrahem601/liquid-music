@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "2.13",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.13.apk",
-  "size": 123708,
-  "sha256": "4e8b81aacd02432f07850be75eb94e28789b1c0d07784a71e6f621237a24c55a",
-  "notes": "2.13 makes a failed cover lookup explain itself: the message now lists every query the app sent, how many results came back and why each one was refused. A file with no artist tag no longer has to match an artist, and the word \"unknown\" is never sent to a catalogue. New: hold a song's three-dot menu and pick Set cover to choose a picture from the phone; that picture is kept for that song and a lookup never replaces it."
+  "versionCode": 16,
+  "versionName": "2.14",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.14.apk",
+  "size": 127804,
+  "sha256": "cb297ffe427b2eb137a1437bdd233769d4e79f5e66fb3441a68addda0c2c2a93",
+  "notes": "2.14 is a light-theme repair. The pale strip behind the clock is gone: the app now runs edge to edge with the real window insets and no accent glow at the top, so the status bar sits on the app's own background in both themes, with dark icons on the light theme. Every icon and label now takes its colour from the theme when it is drawn, so the mini player's play, next and close are visible in light mode instead of white on white. Switches show a filled track in both states, accent text is darkened on the light theme, and the mini player no longer covers content: screens end above it instead of scrolling underneath. The stale \"Songs still without a cover\" row disappears once nothing is missing."
 }
