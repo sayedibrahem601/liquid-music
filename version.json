@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "2.4",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.4.apk",
-  "size": 111420,
-  "sha256": "508c55c65a5ad5049d3fbdb0f6ab27ee6c6d4c9e6959a1ea5e8875482e93dabd",
-  "notes": "2.4 fixes going back from the player: the screen you came from comes back complete, with the mini player still showing the song and the bottom nav bar in place. The Android 13 back gesture and the in-app arrow now take the same path."
+  "versionCode": 7,
+  "versionName": "2.5",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.5.apk",
+  "size": 115516,
+  "sha256": "51824ddc5516ec50de3e6fd9e13cfb953755010d7d1a6b0880ebebf9896ac5e2",
+  "notes": "2.5 finds cover art for songs that have none of their own. Each song is looked up once, the cover is saved on the phone and reused on every later launch, so nothing is downloaded twice. Songs with no match keep the designed placeholder, and with no internet the app simply keeps working."
 }
