@@ -1,13 +1,13 @@
 {
-  "versionCode": 23,
-  "versionName": "2.21",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.21.apk",
+  "versionCode": 24,
+  "versionName": "2.22",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.22.apk",
   "size": 148706,
-  "sha256": "898c5426d25cb9212da33df08bee51d3648589f9217458e9eec1b54e55129a1c",
+  "sha256": "21ba134b1eab9d6b724d323c8185c5e83ed81408f1edcecb0b37ab3d5801b7a4",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/2-LiquidMusic-2.21.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/2-LiquidMusic-2.21.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/2-LiquidMusic-2.21.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.22.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.22.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.22.apk"
   ],
-  "notes": "2.21 fixes the update that failed on his phone. The download now tries three times per host and then moves to a mirror of the same file on another host, because his network could not resolve the download host at all while the update check itself worked. The file is checked against its size and its sha256 before the installer opens, the progress bar no longer sits at 0, and a failure now says in plain words that the phone could not reach the server, with a button that opens the download page in the browser."
+  "notes": "2.22 brings the new transport bar he picked (design 14): prev, play and next sit inside one glass capsule, shuffle and repeat stand outside it on the sides, and the play button is the only filled button. Shuffle now really toggles the queue and repeat cycles off, queue and one song, with the button showing which state is on. It also keeps 2.21's download retries and mirrors and 2.19's crash log."
 }
