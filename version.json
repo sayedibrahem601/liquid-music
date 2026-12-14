@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.3.apk",
+  "versionCode": 6,
+  "versionName": "2.4",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.4.apk",
   "size": 111420,
-  "sha256": "a6e2341cf2be3f829400303f0c2ce944ff82fd40a477449fd9bdcd2960d51532",
-  "notes": "2.3 fixes closing the player: back now restores the screen underneath instead of leaving a blurred empty screen, and the mini player's close button stops playback without closing the app. Every button in the app was walked and tapped in a harness audit; the Settings rows that did nothing now work."
+  "sha256": "508c55c65a5ad5049d3fbdb0f6ab27ee6c6d4c9e6959a1ea5e8875482e93dabd",
+  "notes": "2.4 fixes going back from the player: the screen you came from comes back complete, with the mini player still showing the song and the bottom nav bar in place. The Android 13 back gesture and the in-app arrow now take the same path."
 }
