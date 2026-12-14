@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "2.6",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.6.apk",
+  "versionCode": 9,
+  "versionName": "2.7",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.7.apk",
   "size": 119612,
-  "sha256": "cb03436784067f89eb9e65d8a3ca223c4517ebfc9c0aa37fea8256735fa06784",
-  "notes": "2.6 makes cover art actually work on download-named songs. The lookup no longer waits for the file read, it cleans the name (artist, song, no (Lyric Video) or PROD noise), reads the artist name the catalogue returns, tries the Latin and Arabic halves separately and checks two catalogues before deciding a song has no cover. Old 'no cover' marks from 2.5 are cleared, and Settings has a Download missing artwork button that tells you how many it found."
+  "sha256": "fcc4f59a4fef5940fc42e04590021def440f972616d70d29a6161f52421f0fd4",
+  "notes": "2.7 only accepts a cover when the catalogue result really is the same song by the same artist. The title must match the file name (ignoring case, punctuation, diacritics and Latin/Arabic spelling), the artist from the file name must appear in the result, and a remix or cover version is refused unless the file name says so. Among matches it prefers the song's own release, then a release named after the song, and only then album art. Anything that does not pass keeps the placeholder and is marked so it is not retried. Covers picked by the looser 2.6 matching are thrown away once and looked up again."
 }
