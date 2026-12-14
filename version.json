@@ -1,13 +1,13 @@
 {
-  "versionCode": 26,
-  "versionName": "2.24",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.24.apk",
+  "versionCode": 27,
+  "versionName": "2.25",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.25.apk",
   "size": 152802,
-  "sha256": "7f6470fd0634c12ccc0d0579e1a1d2f3c7304eefdd444d8beb2a682f47d25147",
+  "sha256": "e8756cbbec4d6033b11ad8090f9cab41eafc4a3088fe09defc1acf4b60081624",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.24.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.24.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.24.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.25.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.25.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.25.apk"
   ],
-  "notes": "2.24 removes the volume bar and turns the speaker icon into a mute switch: one tap silences playback, the next restores it, and the icon shows a speaker with an X while muted. The four icons under the controls now share one size and sit on four equal cells, and shuffle and repeat are drawn larger so they carry the same weight as the arrows."
+  "notes": "2.25 makes the lyrics move: the new line rises 10dp and fades in over 300ms instead of switching colour, the list scrolls continuously with the song using the real timestamps so the active line eases to the middle instead of stepping line by line, and lines that have been sung fade back gradually."
 }
