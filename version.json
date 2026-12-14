@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "2.14",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.14.apk",
+  "versionCode": 17,
+  "versionName": "2.15",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.15.apk",
   "size": 127804,
-  "sha256": "cb297ffe427b2eb137a1437bdd233769d4e79f5e66fb3441a68addda0c2c2a93",
-  "notes": "2.14 is a light-theme repair. The pale strip behind the clock is gone: the app now runs edge to edge with the real window insets and no accent glow at the top, so the status bar sits on the app's own background in both themes, with dark icons on the light theme. Every icon and label now takes its colour from the theme when it is drawn, so the mini player's play, next and close are visible in light mode instead of white on white. Switches show a filled track in both states, accent text is darkened on the light theme, and the mini player no longer covers content: screens end above it instead of scrolling underneath. The stale \"Songs still without a cover\" row disappears once nothing is missing."
+  "sha256": "200e167124a5cd2602bf94c623119ac1b72e98d622ec97835025fab0ba1a1d52",
+  "notes": "2.15 fixes the two things wrong with the glass. The drop shadow behind every card, switch and bar is gone: the cards are flat now, nothing spills outside their rounded corners, and depth comes only from the glass layering. Cards, bars and panels also take their surface from the active theme instead of from the blurred page behind them, so the dark theme shows dark cards with readable white text instead of pale panels with white text on top. Corner radii are now the same everywhere: cards 22, bars 26, sheets and panels 28."
 }
