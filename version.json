@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.9",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.9.apk",
+  "versionCode": 12,
+  "versionName": "2.10",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.10.apk",
   "size": 123708,
-  "sha256": "5a8fca01ddafddd0d7f7a38321ac9dc4e41284ec59955843bd04209ec407a62a",
-  "notes": "2.9 fixes the washed-out screen. The background used to be painted with the current cover at almost full strength, which turned the whole app into a pale tint of the artwork and made every cover look faded; it now only adds a hint of the artwork's colour over a dark base, and the cover sheen is lighter, so covers show their real colours. Songs that an earlier version gave up on are looked up again after this update, including Arabic titles that are only listed in Latin letters (فيروز (سألوني الناس) now gets its cover)."
+  "sha256": "b1c687eaebcd448a7f1aec69b268aff1a737d0785ced61067c11f05dba2d9d75",
+  "notes": "2.10 is a diagnostic build. Covers are now drawn with nothing on top of them at all: no sheen, no tint, no scrim, no alpha, and the bitmap is drawn at full opacity whatever it came from. The background is a plain dark gradient with the accent glow only, with no artwork behind the content. Settings > Download missing artwork now retries every song and reports how many were tried, found and left, and lists the songs that still have no cover with the exact query it sent and what came back."
 }
