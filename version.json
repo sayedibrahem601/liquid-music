@@ -1,8 +1,13 @@
 {
-  "versionCode": 22,
-  "versionName": "2.20",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.20.apk",
+  "versionCode": 23,
+  "versionName": "2.21",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.21.apk",
   "size": 148706,
-  "sha256": "6a3844b2ecacd9dfdd6bca73f5aadbf6d9faeef136c68351daefe186d7f3a1c4",
-  "notes": "2.20 makes the lyrics lookup smarter without making it careless. File names are cleaned first (Lyric Video, Official, HD, feat. and brackets are dropped), then the lookup tries four things in order: the strict search, the cleaned artist and title with a near-miss title allowed, the artist alone where only one result inside two seconds is taken and only when its title agrees with the file, and finally the same duration route for a file whose name turned out to be a guest artist. Nothing is attached unless the artist matches and the title is corroborated, and every attempt is written to a log file on the phone. The crash log from 2.19 and the battery exemption row are unchanged."
+  "sha256": "898c5426d25cb9212da33df08bee51d3648589f9217458e9eec1b54e55129a1c",
+  "mirrors": [
+    "https://sayedibrahem601.github.io/liquid-music/2-LiquidMusic-2.21.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/2-LiquidMusic-2.21.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/2-LiquidMusic-2.21.apk"
+  ],
+  "notes": "2.21 fixes the update that failed on his phone. The download now tries three times per host and then moves to a mirror of the same file on another host, because his network could not resolve the download host at all while the update check itself worked. The file is checked against its size and its sha256 before the installer opens, the progress bar no longer sits at 0, and a failure now says in plain words that the phone could not reach the server, with a button that opens the download page in the browser."
 }
