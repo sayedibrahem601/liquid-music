@@ -3,6 +3,6 @@
   "versionName": "2.7",
   "apk": "https://liquid-music.pages.dev/LiquidMusic-2.7.apk",
   "size": 119612,
-  "sha256": "fcc4f59a4fef5940fc42e04590021def440f972616d70d29a6161f52421f0fd4",
+  "sha256": "74a0490cc98bcb5fc0c25f3bc8bb08a229af31316eac1e0809807f9e6f1c228c",
   "notes": "2.7 only accepts a cover when the catalogue result really is the same song by the same artist. The title must match the file name (ignoring case, punctuation, diacritics and Latin/Arabic spelling), the artist from the file name must appear in the result, and a remix or cover version is refused unless the file name says so. Among matches it prefers the song's own release, then a release named after the song, and only then album art. Anything that does not pass keeps the placeholder and is marked so it is not retried. Covers picked by the looser 2.6 matching are thrown away once and looked up again."
 }
