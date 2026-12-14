@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.10",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.10.apk",
+  "versionCode": 13,
+  "versionName": "2.11",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.11.apk",
   "size": 123708,
-  "sha256": "b1c687eaebcd448a7f1aec69b268aff1a737d0785ced61067c11f05dba2d9d75",
-  "notes": "2.10 is a diagnostic build. Covers are now drawn with nothing on top of them at all: no sheen, no tint, no scrim, no alpha, and the bitmap is drawn at full opacity whatever it came from. The background is a plain dark gradient with the accent glow only, with no artwork behind the content. Settings > Download missing artwork now retries every song and reports how many were tried, found and left, and lists the songs that still have no cover with the exact query it sent and what came back."
+  "sha256": "adeb76995c5c3189522d7ea6eed746c70958f2578fcb19fcb5bfea1d8493eddf",
+  "notes": "2.11 fixes the last song without a cover: a file named \"artist (song)\" - the usual way Arabic downloads are named - is now read as that artist and that song, both ways round, and an Arabic name is transliterated with its punctuation removed before the second search. Covers that are found but fail to download no longer stop the app from trying again. Settings > Download missing artwork reports how many were tried, found and left, and lists any song that still has none with the exact query it sent."
 }
