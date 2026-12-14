@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "2.16",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.16.apk",
-  "size": 148706,
-  "sha256": "fc54e07d88b90fe55393a38e98d3f62a07ae106730479a87a188802f34acd0e7",
-  "notes": "2.16 brings automatic lyrics and the new app icon. Every song is looked up by itself on LRCLIB (free, no account) after a scan and at launch, and lyrics are attached only when the artist and the title both match and the catalogue's duration is within five seconds of the file's own, so another version or a cover can never be attached. Synced lyrics follow playback, plain text is shown as plain text, lyrics are stored on the phone so they open offline, and the lyrics screen has Find lyrics online and a Remove action. The launcher icon is now the four glass bars as a real adaptive icon with a monochrome layer for themed icons. The transport row is redrawn: shuffle and repeat are the same size and weight as previous and next, the repeat is the standard two-arrow loop, and only play is larger."
+  "versionCode": 19,
+  "versionName": "2.17",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.17.apk",
+  "size": 144610,
+  "sha256": "de200cf76870d99144ef01bf1bdc107af07319e01da167e1d9cfd573c133b993",
+  "notes": "2.17 fixes the launcher icon. The four bars were sized against the 108dp layer instead of the 72dp the launcher actually shows, so they filled the plate and ran to the edges. They are now 56% of the visible icon, the same proportion as the approved artwork, centred optically with even margins, and checked against the circle mask and MIUI's squircle, which crops harder than stock Android."
 }
