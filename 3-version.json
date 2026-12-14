@@ -1,0 +1,8 @@
+{
+  "versionCode": 4,
+  "versionName": "2.2",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.2.apk",
+  "size": 111420,
+  "sha256": "4c81f22986a72e16c1ae69babdf72197314c22496bd368e11e25ff58fd4d0b9b",
+  "notes": "2.2 fixes the layout on real phones: one screen at a time, no overlapping panels, correct sizing at any screen density and font size. Tracks without artwork now show a designed placeholder cover. Tapping a song plays that song. New: long-press to select songs and delete them from the phone through Android's own confirmation, a close button on the mini player, and every Settings row now does something."
+}
