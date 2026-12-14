@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apk": "1-liquid-music-1.apk",
+  "size": 82748,
+  "sha256": "9b0046e328918502e81c6d74e7ef23a9c37cfa0cf407a0b6dfe3fbd8c36a6dfb",
+  "notes": "First build: Liquid Glass design, local library scan, player with background playback and lock-screen controls."
+}
