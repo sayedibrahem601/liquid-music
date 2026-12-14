@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.11",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.11.apk",
+  "versionCode": 14,
+  "versionName": "2.12",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.12.apk",
   "size": 123708,
-  "sha256": "3d68ad7309e92678e780619edf237b5281f8cd49077f23b8f6d30f01cd691719",
-  "notes": "2.11 fixes the last song without a cover: a file named \"artist (song)\" - the usual way Arabic downloads are named - is now read as that artist and that song, both ways round, and an Arabic name is transliterated with its punctuation removed before the second search. Covers that are found but fail to download no longer stop the app from trying again. Settings > Download missing artwork reports how many were tried, found and left, and lists any song that still has none with the exact query it sent."
+  "sha256": "77c6f484fb186ce44c11812debf8d3f8820a1ad86585032352dce7f1b35e1478",
+  "notes": "2.12 fixes the last song without a cover: the app found the right result and then rejected it because the file name is Arabic and the catalogue spells the same song in Latin letters. Both names are now transliterated before they are compared, so سألوني الناس meets Saalouny El Nas and فيروز meets Fairouz, while a remix by another artist is still refused. Every bracket style is read as \"artist (song)\". Covers already on the phone are shown straight away with no lookup, so the library opens with its covers in place."
 }
