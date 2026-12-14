@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "2.7",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.7.apk",
-  "size": 119612,
-  "sha256": "74a0490cc98bcb5fc0c25f3bc8bb08a229af31316eac1e0809807f9e6f1c228c",
-  "notes": "2.7 only accepts a cover when the catalogue result really is the same song by the same artist. The title must match the file name (ignoring case, punctuation, diacritics and Latin/Arabic spelling), the artist from the file name must appear in the result, and a remix or cover version is refused unless the file name says so. Among matches it prefers the song's own release, then a release named after the song, and only then album art. Anything that does not pass keeps the placeholder and is marked so it is not retried. Covers picked by the looser 2.6 matching are thrown away once and looked up again."
+  "versionCode": 10,
+  "versionName": "2.8",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.8.apk",
+  "size": 123708,
+  "sha256": "2da22e099e3d4a494fd6f599396c68a7ec8ca53f1f69db88b4de9256735aa476",
+  "notes": "2.8 fixes the update loop: the app now reads the version that is actually installed on the phone instead of a hand-written number, so after installing an update it stops offering it and Settings shows the version you really have. Cover art also got stricter and wider: the search is the song name with the singer's name, a result is only accepted when both match, remix and cover versions are refused, the song's own release is preferred over album art, and when an Arabic title finds nothing it is transliterated to Latin (سألوني الناس -> Saalouny El Nas, فيروز -> Fairuz) and searched again with the singer. Covers chosen by the looser 2.7 matching are cleared once on first launch."
 }
