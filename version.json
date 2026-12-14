@@ -1,13 +1,13 @@
 {
-  "versionCode": 29,
-  "versionName": "2.27",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.27.apk",
-  "size": 152802,
-  "sha256": "a59d311a23fe837b561e49155e1eadd36cedbe990d88fefb32d680f90878e130",
+  "versionCode": 30,
+  "versionName": "2.28",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.28.apk",
+  "size": 156898,
+  "sha256": "2cdf4828eec3899872a08f9e216f55fa80249dd697eaf12e2d2280c75ead4e97",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.27.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.27.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.27.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.28.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.28.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.28.apk"
   ],
-  "notes": "2.27 fixes the lyrics running late. The player only reports its position twice a second, and the lyrics were timed straight off that number, so every line waited for the next report and the scroll moved in jumps. The lyrics now keep their own clock between reports, so the line lights up when the song reaches it instead of up to half a second later, and the list moves with the song instead of chasing it. A lyric file's own offset tag is now applied too, and the audio output delay is subtracted so a line lands with the word you hear."
+  "notes": "2.28 fixes everything the review found. Pressing play after the app was closed now loads the song and carries on from where it stopped instead of playing silence. Mute is remembered after a restart and stays muted through a phone call. Play next puts the right song next and no longer repeats one. A folder of files that cannot be played stops instead of skipping forever, and songs you delete leave the queue. The lyrics scroll loop stops when the app is in the background, the player screen no longer redraws artwork every frame, and the cover picker no longer freezes the screen. The update download has a Cancel button, scrubbing shows the time under your finger, hand-stamped lyric lines use the same clock as the lyrics screen, and the lyrics editor saves your work when you leave it."
 }
