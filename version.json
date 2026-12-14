@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "2.17",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.17.apk",
+  "versionCode": 20,
+  "versionName": "2.18",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.18.apk",
   "size": 144610,
-  "sha256": "de200cf76870d99144ef01bf1bdc107af07319e01da167e1d9cfd573c133b993",
-  "notes": "2.17 fixes the launcher icon. The four bars were sized against the 108dp layer instead of the 72dp the launcher actually shows, so they filled the plate and ran to the edges. They are now 56% of the visible icon, the same proportion as the approved artwork, centred optically with even margins, and checked against the circle mask and MIUI's squircle, which crops harder than stock Android."
+  "sha256": "02e9fd54a2ece8657c76314b8a610503f5a85dbc49fef9a207f999b008d988ed",
+  "notes": "2.18 puts the transport row into the design Sayed chose: shuffle, previous, play, next, repeat on the background itself with no card, five equal slots so the two ends mirror each other, thin outline icons, and play the only filled element. Shuffle turns queue shuffling on and off, repeat cycles off, repeat the queue and repeat the one song, and each button shows its state in the accent colour."
 }
