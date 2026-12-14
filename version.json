@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "2.19",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.19.apk",
+  "versionCode": 22,
+  "versionName": "2.20",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.20.apk",
   "size": 148706,
-  "sha256": "8f9da665cfd2727bcceb4593513db170640b81063a69a5fe58b0f2a58088ecfc",
-  "notes": "2.19 is about the app closing by itself. It now writes every crash to a file on the phone (Settings > Keeping it alive > Last crash shows it, with a Clear button), and it fixes one real cause found in the code: the automatic lyrics lookup called back into the Settings and lyrics screens from its own background thread, and Android kills an app that touches its views from a background thread. The same screen has Battery: keep running, which opens the system switch that stops MIUI closing the app in the background. If it still exits, the log now names the reason."
+  "sha256": "6a3844b2ecacd9dfdd6bca73f5aadbf6d9faeef136c68351daefe186d7f3a1c4",
+  "notes": "2.20 makes the lyrics lookup smarter without making it careless. File names are cleaned first (Lyric Video, Official, HD, feat. and brackets are dropped), then the lookup tries four things in order: the strict search, the cleaned artist and title with a near-miss title allowed, the artist alone where only one result inside two seconds is taken and only when its title agrees with the file, and finally the same duration route for a file whose name turned out to be a guest artist. Nothing is attached unless the artist matches and the title is corroborated, and every attempt is written to a log file on the phone. The crash log from 2.19 and the battery exemption row are unchanged."
 }
