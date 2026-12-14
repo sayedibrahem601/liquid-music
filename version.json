@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apk": "1-liquid-music-1.apk",
-  "size": 82748,
-  "sha256": "9b0046e328918502e81c6d74e7ef23a9c37cfa0cf407a0b6dfe3fbd8c36a6dfb",
-  "notes": "First build: Liquid Glass design, local library scan, player with background playback and lock-screen controls."
+  "versionCode": 2,
+  "versionName": "2.0",
+  "apk": "https://github.com/sayedibrahem601/liquid-music/releases/download/v2.0/12-LiquidMusic-2.0.apk",
+  "size": 103228,
+  "sha256": "e06eaeec0d60ae6760f2ba4267032ea7bb2086ce30e2a2916d1a13bd92241be6",
+  "notes": "2.0 adds synced lyrics with word-level highlighting, an LRC importer and editor, equalizer with presets, bass boost, playback speed and a sleep timer, plus queue reordering."
 }
