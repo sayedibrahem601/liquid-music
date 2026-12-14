@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "2.8",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.8.apk",
+  "versionCode": 11,
+  "versionName": "2.9",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.9.apk",
   "size": 123708,
-  "sha256": "2da22e099e3d4a494fd6f599396c68a7ec8ca53f1f69db88b4de9256735aa476",
-  "notes": "2.8 fixes the update loop: the app now reads the version that is actually installed on the phone instead of a hand-written number, so after installing an update it stops offering it and Settings shows the version you really have. Cover art also got stricter and wider: the search is the song name with the singer's name, a result is only accepted when both match, remix and cover versions are refused, the song's own release is preferred over album art, and when an Arabic title finds nothing it is transliterated to Latin (سألوني الناس -> Saalouny El Nas, فيروز -> Fairuz) and searched again with the singer. Covers chosen by the looser 2.7 matching are cleared once on first launch."
+  "sha256": "5a8fca01ddafddd0d7f7a38321ac9dc4e41284ec59955843bd04209ec407a62a",
+  "notes": "2.9 fixes the washed-out screen. The background used to be painted with the current cover at almost full strength, which turned the whole app into a pale tint of the artwork and made every cover look faded; it now only adds a hint of the artwork's colour over a dark base, and the cover sheen is lighter, so covers show their real colours. Songs that an earlier version gave up on are looked up again after this update, including Arabic titles that are only listed in Latin letters (فيروز (سألوني الناس) now gets its cover)."
 }
