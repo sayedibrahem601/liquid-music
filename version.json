@@ -1,13 +1,13 @@
 {
-  "versionCode": 27,
-  "versionName": "2.25",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.25.apk",
+  "versionCode": 28,
+  "versionName": "2.26",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.26.apk",
   "size": 152802,
-  "sha256": "e8756cbbec4d6033b11ad8090f9cab41eafc4a3088fe09defc1acf4b60081624",
+  "sha256": "b941587c0b72fc2998c548f9ddea76e2a800bd37f8055b81117e4c0ce01b08a4",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.25.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.25.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.25.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.26.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.26.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.26.apk"
   ],
-  "notes": "2.25 makes the lyrics move: the new line rises 10dp and fades in over 300ms instead of switching colour, the list scrolls continuously with the song using the real timestamps so the active line eases to the middle instead of stepping line by line, and lines that have been sung fade back gradually."
+  "notes": "2.26 replaces the lyrics screen's back-to-current-line button glyph. It now shows the target mark you picked: an open ring with four tick marks and a solid centre dot, so it no longer looks like a download arrow. Same size, same position, same behaviour: it appears once you scroll away and returns the list to the line being sung."
 }
