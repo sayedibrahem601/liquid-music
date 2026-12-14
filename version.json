@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "2.0",
-  "apk": "https://github.com/sayedibrahem601/liquid-music/releases/download/v2.0/12-LiquidMusic-2.0.apk",
-  "size": 103228,
-  "sha256": "e06eaeec0d60ae6760f2ba4267032ea7bb2086ce30e2a2916d1a13bd92241be6",
-  "notes": "2.0 adds synced lyrics with word-level highlighting, an LRC importer and editor, equalizer with presets, bass boost, playback speed and a sleep timer, plus queue reordering."
+  "versionCode": 3,
+  "versionName": "2.1",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.1.apk",
+  "size": 107324,
+  "sha256": "b3021c68c70e4a1c95ed5fb8d7ef71bced226086241f4172bfe486dd1f602127",
+  "notes": "2.1 adds swipe to change track, an in-app volume slider, playlist reordering and custom covers, clear queue and clear recent searches, and a fixed light theme."
 }
