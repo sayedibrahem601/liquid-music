@@ -1,13 +1,13 @@
 {
-  "versionCode": 28,
-  "versionName": "2.26",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.26.apk",
+  "versionCode": 29,
+  "versionName": "2.27",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.27.apk",
   "size": 152802,
-  "sha256": "b941587c0b72fc2998c548f9ddea76e2a800bd37f8055b81117e4c0ce01b08a4",
+  "sha256": "a59d311a23fe837b561e49155e1eadd36cedbe990d88fefb32d680f90878e130",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.26.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.26.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.26.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.27.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.27.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.27.apk"
   ],
-  "notes": "2.26 replaces the lyrics screen's back-to-current-line button glyph. It now shows the target mark you picked: an open ring with four tick marks and a solid centre dot, so it no longer looks like a download arrow. Same size, same position, same behaviour: it appears once you scroll away and returns the list to the line being sung."
+  "notes": "2.27 fixes the lyrics running late. The player only reports its position twice a second, and the lyrics were timed straight off that number, so every line waited for the next report and the scroll moved in jumps. The lyrics now keep their own clock between reports, so the line lights up when the song reaches it instead of up to half a second later, and the list moves with the song instead of chasing it. A lyric file's own offset tag is now applied too, and the audio output delay is subtracted so a line lands with the word you hear."
 }
