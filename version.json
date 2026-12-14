@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "2.12",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.12.apk",
+  "versionCode": 15,
+  "versionName": "2.13",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.13.apk",
   "size": 123708,
-  "sha256": "77c6f484fb186ce44c11812debf8d3f8820a1ad86585032352dce7f1b35e1478",
-  "notes": "2.12 fixes the last song without a cover: the app found the right result and then rejected it because the file name is Arabic and the catalogue spells the same song in Latin letters. Both names are now transliterated before they are compared, so سألوني الناس meets Saalouny El Nas and فيروز meets Fairouz, while a remix by another artist is still refused. Every bracket style is read as \"artist (song)\". Covers already on the phone are shown straight away with no lookup, so the library opens with its covers in place."
+  "sha256": "4e8b81aacd02432f07850be75eb94e28789b1c0d07784a71e6f621237a24c55a",
+  "notes": "2.13 makes a failed cover lookup explain itself: the message now lists every query the app sent, how many results came back and why each one was refused. A file with no artist tag no longer has to match an artist, and the word \"unknown\" is never sent to a catalogue. New: hold a song's three-dot menu and pick Set cover to choose a picture from the phone; that picture is kept for that song and a lookup never replaces it."
 }
