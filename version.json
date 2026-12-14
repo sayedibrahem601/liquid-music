@@ -1,13 +1,13 @@
 {
-  "versionCode": 25,
-  "versionName": "2.23",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.23.apk",
+  "versionCode": 26,
+  "versionName": "2.24",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.24.apk",
   "size": 152802,
-  "sha256": "af087960b2c2f6732ea6b5cc1557c957f70fb2eb0ccea6dd1410d65ba2e7e67f",
+  "sha256": "7f6470fd0634c12ccc0d0579e1a1d2f3c7304eefdd444d8beb2a682f47d25147",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.23.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.23.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.23.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.24.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.24.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.24.apk"
   ],
-  "notes": "2.23 changes the repeat button to the shape he picked (two arrows in an open rounded rectangle) and rebuilds the row under the player controls to match his chosen design: a speaker icon with a longer volume bar, and the heart, queue and sliders at the measured positions and sizes. Repeat still cycles off, queue and one song, with repeat-one marked by a small 1 inside the rectangle."
+  "notes": "2.24 removes the volume bar and turns the speaker icon into a mute switch: one tap silences playback, the next restores it, and the icon shows a speaker with an X while muted. The four icons under the controls now share one size and sit on four equal cells, and shuffle and repeat are drawn larger so they carry the same weight as the arrows."
 }
