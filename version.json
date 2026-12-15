@@ -1,13 +1,13 @@
 {
- "versionCode": 41,
- "versionName": "2.39",
- "sha256": "ad36d11023fc3a32f963d4e1d97388674d123d17afdf201e473e2744d002df42",
- "size": 165090,
- "apk": "https://liquid-music.pages.dev/LiquidMusic-2.39.apk",
+ "versionCode": 42,
+ "versionName": "2.40",
+ "sha256": "300c9cfe01da6c102168920abcdbdb552177ef807e2bd81c34e3ba4a010f1afa",
+ "size": 214467,
+ "apk": "https://liquid-music.pages.dev/LiquidMusic-2.40.apk",
  "mirrors": [
-  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.39.apk",
-  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.39.apk",
-  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.39.apk"
+  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.40.apk",
+  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.40.apk",
+  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.40.apk"
  ],
- "notes": "2.39 is the readability pass. In the light theme the glass is now a milky white pane instead of a dark wash: every card, the nav bar, the mini player, the search field, the round buttons and the unselected side of the theme switch sit on white with a thin edge and a soft shadow. Every row in the library is its own pane of glass, and the same row is used in Recently added. Text was measured against the pixels it actually sits on: the faintest pair in the app is now 5.04:1 and nothing is below 4.5:1 in either theme, over a light, a dark and a coloured cover. The lyrics screen owns its ground so the words always have a known colour behind them, and the player and the lyrics screen no longer leave a dead band at the bottom."
+ "notes": "2.40 is the glass and the swipe. The frost now comes from a real blur library instead of a hand written pass, so what sits behind a card keeps its shape. The edge of every pane is no longer one line: it is light bending across the frame, bright where it is lit, with a hairline of specular on the top rim and a soft shadow pooling inside the bottom, so a card reads as a slab of glass rather than a coloured rectangle. Colour behind the glass is a little richer, and a card takes a touch of light under your finger without moving. On the player, swipe the cover or the words left or right: the song changes with the cover leading and the words following a beat behind, while the coloured background slides with them. The seek bar and the transport are untouched by the gesture."
 }
