@@ -1,13 +1,13 @@
 {
- "versionCode": 39,
- "versionName": "2.37",
- "sha256": "992025a2b53bdb705e1d78270e546b56fd871733f0c1a40044e5a1a652e7a0fe",
- "size": 160994,
- "apk": "https://liquid-music.pages.dev/LiquidMusic-2.37.apk",
+ "versionCode": 40,
+ "versionName": "2.38",
+ "sha256": "0ed9917540b4fa77597111c9c1f79f5dd4c269c750a8b56133b1d383cdb7d810",
+ "size": 165090,
+ "apk": "https://liquid-music.pages.dev/LiquidMusic-2.38.apk",
  "mirrors": [
-  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.37.apk",
-  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.37.apk",
-  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.37.apk"
+  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.38.apk",
+  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.38.apk",
+  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.38.apk"
  ],
- "notes": "2.37 is the glass pass. Every card, sheet and bar now blurs the screen that is actually behind it, so the surface changes with what it covers instead of reading as one flat colour. Each panel has a two layer rim, a hairline that catches light at the top left and a specular line along the top edge, and the active element alone carries the gold glow: the playing button and the selected tab. On Android 13 and newer the blur is bent through a shader near the panel edge, so the glass reads as a lens rather than a frost. The theme switch from 2.35 is unchanged: Theme, then Light or Dark, in the one gold accent."
+ "notes": "2.38 gives the app a room of its own. The song that is playing paints the whole background: its cover is blown up past the screen, blurred until only the colour is left and pushed in saturation, so every screen sits on a soft wash of that song instead of a flat surface. The wash cross-fades when the track changes, and the cards, bars and sheets blur it, so the glass finally has something to bend. It is held to a brightness the text can live on in both themes, so a bright cover cannot wash the labels out. With nothing playing the background is a calm neutral slate, not an empty black page."
 }
