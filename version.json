@@ -1,13 +1,13 @@
 {
-  "versionCode": 36,
-  "versionName": "2.34",
-  "sha256": "4d6230f8f52495c8f3eed3c80bb8d57f8eb6cf6992f999308f5dd7392e9e9b77",
+  "versionCode": 37,
+  "versionName": "2.35",
+  "sha256": "c40cfd03eb051177e5e3b9ccd661d67918b6646124244031f1fdb91e017988f6",
   "size": 160994,
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.34.apk",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.35.apk",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.34.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.34.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.34.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.35.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.35.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.35.apk"
   ],
-  "notes": "2.34 has the progress dot he picked: the same thin track, with a bigger dot in the app's accent colour and a soft halo around it. The halo is calm at rest and the dot grows a little while he holds the bar. The colour comes from the theme, so it follows his accent.\n\nIt also fixes a bug he hit on 2.33: after the crossfade handed over to the next song, the Now Playing screen could keep showing the old song's name, artwork and length while the new song played. Some files report their end late, so the handover waited for a signal that never came. The handover now happens the moment the outgoing song is silent, and the screen, the lock screen and the notification switch to the new song with it."
+  "notes": "2.35 makes the theme a two-part switch: Theme, then Light or Dark, the chosen side filled with the accent. One tap changes it straight away and the choice is remembered.\n\nThe accent is now one fixed colour everywhere, the gold #C6B787, set in a single place in the theme. The Dynamic accent switch and the Accent colour row with its six circles are gone, and nothing takes its colour from the album art any more, so the app no longer changes colour with the songs."
 }
