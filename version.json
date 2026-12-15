@@ -1,13 +1,13 @@
 {
-  "versionCode": 32,
-  "versionName": "2.30",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.30.apk",
+  "versionCode": 33,
+  "versionName": "2.31",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.31.apk",
   "size": 156898,
-  "sha256": "da465be6b9d1bd8e7f222481c610ca28fcc0ae7c9228818caae02c89daf85793",
+  "sha256": "e132bbddbac6329f2579d8c8acdae949c721a776eea697505a123614e2bb3c1a",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.30.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.30.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.30.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.31.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.31.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.31.apk"
   ],
-  "notes": "2.30 makes the update show up by itself: the app now asks the server every time you come back to it (at most once every ten minutes), not only when it starts, so a phone left on an older build gets told about the new one. Pressing Check for updates now shows a progress dialog until the answer arrives instead of a two second toast, so it is clear something is happening. Also in this build: the third review fixes - play next keeps its place in a shuffled queue, the queue order survives a restart, the library index cannot skip a song during a rescan, the lyrics editor saves on the way out and cannot crash on a failed save, pruning no longer leaves a background service, the update download has a real two minute cap, the lyrics hold still while audio buffers, and a second cover pick is not overwritten by the first."
+  "notes": "2.31 is a small clean-up build from the fourth review. Clearing the search box now removes the old \"no songs match\" message instead of leaving it on screen. The update prompt you dismiss with Later stays dismissed for that version instead of coming back every ten minutes, and pressing Check for updates while a check is already running now tells you it is still checking instead of doing nothing. Everything else is unchanged."
 }
