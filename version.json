@@ -1,13 +1,13 @@
 {
-  "versionCode": 33,
-  "versionName": "2.31",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.31.apk",
+  "versionCode": 34,
+  "versionName": "2.32",
+  "sha256": "3668e37527201489b77062f9f9eb980fcac35f98aa31d1142618705d4c3f1ce1",
   "size": 156898,
-  "sha256": "e132bbddbac6329f2579d8c8acdae949c721a776eea697505a123614e2bb3c1a",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.32.apk",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.31.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.31.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.31.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.32.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.32.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.32.apk"
   ],
-  "notes": "2.31 is a small clean-up build from the fourth review. Clearing the search box now removes the old \"no songs match\" message instead of leaving it on screen. The update prompt you dismiss with Later stays dismissed for that version instead of coming back every ten minutes, and pressing Check for updates while a check is already running now tells you it is still checking instead of doing nothing. Everything else is unchanged."
+  "notes": "2.32 removes the faint horizontal line in the background below the last song row. The window now paints one background for the whole app instead of each screen painting its own over a darker layer, so there is no edge where a screen ends, on any screen. The blurred full-screen backdrop that only showed in those strips is no longer built, so changing tracks is a little lighter too. Also: when the mini player appears, the space it needs is now reserved straight away, so a list's last row cannot sit under it."
 }
