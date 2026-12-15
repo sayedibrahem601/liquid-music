@@ -1,13 +1,13 @@
 {
-  "versionCode": 37,
-  "versionName": "2.35",
-  "sha256": "c40cfd03eb051177e5e3b9ccd661d67918b6646124244031f1fdb91e017988f6",
-  "size": 160994,
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.35.apk",
-  "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.35.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.35.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.35.apk"
-  ],
-  "notes": "2.35 makes the theme a two-part switch: Theme, then Light or Dark, the chosen side filled with the accent. One tap changes it straight away and the choice is remembered.\n\nThe accent is now one fixed colour everywhere, the gold #C6B787, set in a single place in the theme. The Dynamic accent switch and the Accent colour row with its six circles are gone, and nothing takes its colour from the album art any more, so the app no longer changes colour with the songs."
+ "versionCode": 39,
+ "versionName": "2.37",
+ "sha256": "992025a2b53bdb705e1d78270e546b56fd871733f0c1a40044e5a1a652e7a0fe",
+ "size": 160994,
+ "apk": "https://liquid-music.pages.dev/LiquidMusic-2.37.apk",
+ "mirrors": [
+  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.37.apk",
+  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.37.apk",
+  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.37.apk"
+ ],
+ "notes": "2.37 is the glass pass. Every card, sheet and bar now blurs the screen that is actually behind it, so the surface changes with what it covers instead of reading as one flat colour. Each panel has a two layer rim, a hairline that catches light at the top left and a specular line along the top edge, and the active element alone carries the gold glow: the playing button and the selected tab. On Android 13 and newer the blur is bent through a shader near the panel edge, so the glass reads as a lens rather than a frost. The theme switch from 2.35 is unchanged: Theme, then Light or Dark, in the one gold accent."
 }
