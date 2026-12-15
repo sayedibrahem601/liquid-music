@@ -1,13 +1,13 @@
 {
-  "versionCode": 31,
-  "versionName": "2.29",
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.29.apk",
+  "versionCode": 32,
+  "versionName": "2.30",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.30.apk",
   "size": 156898,
-  "sha256": "b720bb374c525509ed62d3deddd4f326770bc157db3b9fde574b3411e29d72f9",
+  "sha256": "da465be6b9d1bd8e7f222481c610ca28fcc0ae7c9228818caae02c89daf85793",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.29.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.29.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.29.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.30.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.30.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.30.apk"
   ],
-  "notes": "2.29 fixes what the second review found in 2.28. Play next now puts the right song next even with shuffle on, and keeps the rest of the shuffled order instead of reshuffling it. Play next on the song already playing does nothing instead of adding it twice. A song that had already finished starts from the beginning when you reopen it instead of jumping to the next track. Reopening after a restart goes back to the song that was playing, not a neighbour. The lyrics hold still while the audio buffers instead of running ahead. Leaving the lyrics editor can no longer crash if the save fails - it tells you instead. The update download now has a real time limit. Pruning a deleted song no longer leaves a background service running, and picking a cover twice keeps the newer picture."
+  "notes": "2.30 makes the update show up by itself: the app now asks the server every time you come back to it (at most once every ten minutes), not only when it starts, so a phone left on an older build gets told about the new one. Pressing Check for updates now shows a progress dialog until the answer arrives instead of a two second toast, so it is clear something is happening. Also in this build: the third review fixes - play next keeps its place in a shuffled queue, the queue order survives a restart, the library index cannot skip a song during a rescan, the lyrics editor saves on the way out and cannot crash on a failed save, pruning no longer leaves a background service, the update download has a real two minute cap, the lyrics hold still while audio buffers, and a second cover pick is not overwritten by the first."
 }
