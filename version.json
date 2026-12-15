@@ -1,13 +1,13 @@
 {
-  "versionCode": 35,
-  "versionName": "2.33",
-  "sha256": "6a9033f76acc84db435e7a11a874b792fd851847e194fb01fd6d7390bce910bc",
+  "versionCode": 36,
+  "versionName": "2.34",
+  "sha256": "4d6230f8f52495c8f3eed3c80bb8d57f8eb6cf6992f999308f5dd7392e9e9b77",
   "size": 160994,
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.33.apk",
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.34.apk",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.33.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.33.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.33.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.34.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.34.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.34.apk"
   ],
-  "notes": "2.33 makes the join between songs gapless: the next song is loaded and started while the current one is still playing, and the two overlap for 2 seconds, one fading down as the other fades up. It works at the natural end of a song, with shuffle, with play next, and round the end of the queue in repeat-all. Repeat-one restarts the same song with no fade into itself. A new switch under Audio, Gapless and crossfade, turns it off: it is on by default, remembered across restarts, and takes effect immediately. Next and previous still switch instantly, which is what a button press should do. Seeking, pausing, skipping or muting in the middle of a fade gives the volume straight back, so a song can never be left quiet."
+  "notes": "2.34 has the progress dot he picked: the same thin track, with a bigger dot in the app's accent colour and a soft halo around it. The halo is calm at rest and the dot grows a little while he holds the bar. The colour comes from the theme, so it follows his accent.\n\nIt also fixes a bug he hit on 2.33: after the crossfade handed over to the next song, the Now Playing screen could keep showing the old song's name, artwork and length while the new song played. Some files report their end late, so the handover waited for a signal that never came. The handover now happens the moment the outgoing song is silent, and the screen, the lock screen and the notification switch to the new song with it."
 }
