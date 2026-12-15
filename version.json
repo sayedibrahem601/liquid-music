@@ -1,13 +1,13 @@
 {
-  "versionCode": 34,
-  "versionName": "2.32",
-  "sha256": "3668e37527201489b77062f9f9eb980fcac35f98aa31d1142618705d4c3f1ce1",
-  "size": 156898,
-  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.32.apk",
+  "versionCode": 35,
+  "versionName": "2.33",
+  "sha256": "6a9033f76acc84db435e7a11a874b792fd851847e194fb01fd6d7390bce910bc",
+  "size": 160994,
+  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.33.apk",
   "mirrors": [
-    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.32.apk",
-    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.32.apk",
-    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.32.apk"
+    "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.33.apk",
+    "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.33.apk",
+    "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.33.apk"
   ],
-  "notes": "2.32 removes the faint horizontal line in the background below the last song row. The window now paints one background for the whole app instead of each screen painting its own over a darker layer, so there is no edge where a screen ends, on any screen. The blurred full-screen backdrop that only showed in those strips is no longer built, so changing tracks is a little lighter too. Also: when the mini player appears, the space it needs is now reserved straight away, so a list's last row cannot sit under it."
+  "notes": "2.33 makes the join between songs gapless: the next song is loaded and started while the current one is still playing, and the two overlap for 2 seconds, one fading down as the other fades up. It works at the natural end of a song, with shuffle, with play next, and round the end of the queue in repeat-all. Repeat-one restarts the same song with no fade into itself. A new switch under Audio, Gapless and crossfade, turns it off: it is on by default, remembered across restarts, and takes effect immediately. Next and previous still switch instantly, which is what a button press should do. Seeking, pausing, skipping or muting in the middle of a fade gives the volume straight back, so a song can never be left quiet."
 }
