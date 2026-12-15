@@ -1,13 +1,13 @@
 {
- "versionCode": 42,
- "versionName": "2.40",
- "sha256": "300c9cfe01da6c102168920abcdbdb552177ef807e2bd81c34e3ba4a010f1afa",
+ "versionCode": 43,
+ "versionName": "2.41",
+ "sha256": "d988b25c34fad7a83039e00aa70ae2b831a7d096918272ed4977c6d7d1c086b6",
  "size": 214467,
- "apk": "https://liquid-music.pages.dev/LiquidMusic-2.40.apk",
+ "apk": "https://liquid-music.pages.dev/LiquidMusic-2.41.apk",
  "mirrors": [
-  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.40.apk",
-  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.40.apk",
-  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.40.apk"
+  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.41.apk",
+  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.41.apk",
+  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.41.apk"
  ],
- "notes": "2.40 is the glass and the swipe. The frost now comes from a real blur library instead of a hand written pass, so what sits behind a card keeps its shape. The edge of every pane is no longer one line: it is light bending across the frame, bright where it is lit, with a hairline of specular on the top rim and a soft shadow pooling inside the bottom, so a card reads as a slab of glass rather than a coloured rectangle. Colour behind the glass is a little richer, and a card takes a touch of light under your finger without moving. On the player, swipe the cover or the words left or right: the song changes with the cover leading and the words following a beat behind, while the coloured background slides with them. The seek bar and the transport are untouched by the gesture."
+ "notes": "2.41 makes the glass actually read as glass. In the light theme the pane is far less white, so the colour behind it comes through blurred, and the wash itself now takes the cover's own dominant colour, so even a grey cover gives the glass something to bend. The edge carries more light, the cover has a thin glass rim instead of a dark frame, the album line is readable, the seek thumb never touches the edge, and the player and the lyrics run all the way to the gesture bar in one colour with no seam."
 }
