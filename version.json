@@ -5,9 +5,9 @@
  "size": 165090,
  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.38.apk",
  "mirrors": [
-  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.38.apk",
-  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.38.apk",
-  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.38.apk"
+  "https://sayedibrahem601.github.io/liquid-music/3-LiquidMusic-2.38.apk",
+  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/3-LiquidMusic-2.38.apk",
+  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/3-LiquidMusic-2.38.apk"
  ],
  "notes": "2.38 gives the app a room of its own. The song that is playing paints the whole background: its cover is blown up past the screen, blurred until only the colour is left and pushed in saturation, so every screen sits on a soft wash of that song instead of a flat surface. The wash cross-fades when the track changes, and the cards, bars and sheets blur it, so the glass finally has something to bend. It is held to a brightness the text can live on in both themes, so a bright cover cannot wash the labels out. With nothing playing the background is a calm neutral slate, not an empty black page."
 }
