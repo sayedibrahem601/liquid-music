@@ -1,13 +1,13 @@
 {
- "versionCode": 44,
- "versionName": "2.42",
- "sha256": "2ee36344b166a9f63996b4eb2fad274e286c3a1f31039ed473b84a411270b3f0",
+ "versionCode": 45,
+ "versionName": "2.43",
+ "sha256": "4c08b721d77174d3abb3e8bf3d9b6aa4b1a4281f89f41d857fa869799f7bd05b",
  "size": 214467,
- "apk": "https://liquid-music.pages.dev/LiquidMusic-2.42.apk",
+ "apk": "https://liquid-music.pages.dev/LiquidMusic-2.43.apk",
  "mirrors": [
-  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.42.apk",
-  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.42.apk",
-  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.42.apk"
+  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.43.apk",
+  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.43.apk",
+  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.43.apk"
  ],
- "notes": "2.42 is the screen-by-screen pass. A tab always gets its bars back, so the player can no longer leave the mini player and the nav bar overlapping the content, and a bar-less screen now reaches both the status bar and the gesture bar in one colour with no seam. The player keeps the full window, the cover keeps a thin glass rim, and every screen was checked in both themes."
+ "notes": "2.43 is the functional pass. Search now matches Arabic however it is typed (alef with or without hamza, ya/alef maqsura, ta marbuta, harakat, tatweel), an empty library says so instead of showing a blank panel, and the player only swipes at the ends of the queue when there is really a song to reach, so a single-song queue stays put. Nothing in the look changed."
 }
