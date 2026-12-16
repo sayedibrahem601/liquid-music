@@ -5,9 +5,9 @@
  "size": 214467,
  "apk": "https://liquid-music.pages.dev/LiquidMusic-2.45.apk",
  "mirrors": [
-  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.45.apk",
-  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.45.apk",
-  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.45.apk"
+  "https://sayedibrahem601.github.io/liquid-music/LiquidMusic-2.45.apk",
+  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/LiquidMusic-2.45.apk",
+  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/LiquidMusic-2.45.apk"
  ],
  "notes": "2.45 makes the mini player's icons solid. Pause is two filled slabs, next is a filled triangle with a solid bar, play is a bigger filled triangle, and the close X is drawn with a heavy stroke. They are larger too, so the filled shapes read at bar size. Nothing else changed."
 }
