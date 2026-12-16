@@ -1,13 +1,13 @@
 {
- "versionCode": 46,
- "versionName": "2.44",
- "sha256": "586f6b1a5cde96218df3145ddb3195f71310f969a5a4f04345af4fc322257acb",
+ "versionCode": 47,
+ "versionName": "2.45",
+ "sha256": "9cc4ea4ff017e15f1d916317333a5290fd67f395ff34498a412b0f95ed87eba8",
  "size": 214467,
- "apk": "https://liquid-music.pages.dev/LiquidMusic-2.44.apk",
+ "apk": "https://liquid-music.pages.dev/LiquidMusic-2.45.apk",
  "mirrors": [
-  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.44.apk",
-  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.44.apk",
-  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.44.apk"
+  "https://sayedibrahem601.github.io/liquid-music/1-LiquidMusic-2.45.apk",
+  "https://raw.githubusercontent.com/sayedibrahem601/liquid-music/main/1-LiquidMusic-2.45.apk",
+  "https://cdn.jsdelivr.net/gh/sayedibrahem601/liquid-music@main/1-LiquidMusic-2.45.apk"
  ],
- "notes": "2.44 makes the glass one surface. Every card on a screen is the same tone wherever it sits in the scroll: the pane has a fixed base tone and the wash behind it now tints it with colour only, never with its brightness. The drop shadow is gone from every surface, replaced by one hairline edge, so no card has a halo around its corners. The lyrics screen keeps the song's colour in the light theme instead of a white page, and its resting words are near black. The mini player's icons are bigger and solid. The transport and the four buttons under it give a short system tick on a press."
+ "notes": "2.45 makes the mini player's icons solid. Pause is two filled slabs, next is a filled triangle with a solid bar, play is a bigger filled triangle, and the close X is drawn with a heavy stroke. They are larger too, so the filled shapes read at bar size. Nothing else changed."
 }
